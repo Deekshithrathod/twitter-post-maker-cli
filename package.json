@@ -1,23 +1,38 @@
 {
   "name": "twitter-post-maker",
   "version": "1.0.0",
-  "description": "",
+  "description": "Generate Twitter/OG preview images from a URL using selectable templates",
   "main": "./build/main.js",
-  "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1",
-    "build": "tsc"
+  "bin": {
+    "tp-cli": "./build/main.js"
   },
-  "keywords": [],
+  "scripts": {
+    "build": "tsc",
+    "start": "node build/server.js",
+    "server": "node build/server.js",
+    "cli": "node build/main.js",
+    "pretest": "tsc -p tsconfig.test.json",
+    "test": "node --test build-test/test/*.test.js",
+    "typecheck": "tsc --noEmit"
+  },
+  "keywords": [
+    "twitter",
+    "open-graph",
+    "og-image",
+    "screenshot",
+    "puppeteer"
+  ],
   "author": "",
   "license": "ISC",
   "devDependencies": {
+    "@types/express": "^4.17.21",
     "@types/node": "^20.4.5",
     "nodemon": "^3.0.1",
     "typescript": "^5.1.6"
   },
   "dependencies": {
-    "canvas": "^2.11.2",
     "commander": "^11.0.0",
+    "express": "^4.19.2",
     "puppeteer": "^20.9.0",
     "sharp": "^0.32.4"
   }
