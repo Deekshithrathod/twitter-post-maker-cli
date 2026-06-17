@@ -40,11 +40,16 @@ dist/**/*
 # ignore yarn.lock
 yarn.lock
 
-# build 
+# build
 build
+build-test
+
+# web build output
+web/dist
 
 # base image local
 base.png
 
 # output images dir
 outputs
+output
